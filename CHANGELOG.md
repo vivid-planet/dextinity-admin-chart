@@ -1,5 +1,11 @@
 # dextinity-admin
 
+## 1.0.1
+
+### Patch Changes
+
+- af5fd8f: Add the chart repository as the chart's source, so that Renovate links pull requests for chart updates to the repository and shows the changelog
+
 ## 1.0.0
 
 ### Major Changes
